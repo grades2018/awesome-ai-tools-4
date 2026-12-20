@@ -1680,6 +1680,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI Paraphrasing Tool](https://contentbot.ai/paraphrasing-tool) — Use the world's most advanced artificial intelligence to paraphrase content on the fly. From full articles to product descriptions, our paraphrasing tool will rewrite any content you like with AI!
 - [chatGPT save history to Notion](https://chrome.google.com/webstore/detail/chatgpt-save-history-to-n/ddjioimofpjakfcpimdlbicbljlmfbac) — A chrome extension that saves chatGPT conversation to notion by converting html to markdown and then markdown to notion blocks.
 - [MindMap AI](https://mindmapai.app/text-summarizer) — Convert PDFs, videos, text into structured mind maps with AI Copilot
+- [ReMynd](https://remyndai.com) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [DetangleAI](https://detangle.ai/) — Summarize any video, audio or text using AI
 - [Gimme Summary AI](https://gimmesummary.ai/) — Free chrome extension to summarize articles on the web using ChatGPT AI
 - [Glasp](https://glasp.co/ai-writing) — Glasp is a social web highlighter that people can highlight and organize quotes and thoughts from the web, and access other like-minded people’s learning.
